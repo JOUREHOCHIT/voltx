@@ -1,0 +1,363 @@
+@font-face {
+    font-family: cocaColaFont;
+    src: url(assets/fonts/lokicola.ttf);
+}
+
+body {
+    padding-bottom: 5px;
+    background-color: #111111;
+}
+
+p {
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Hero image */
+#main_3d_image {
+    background-image: url(assets/images/main_3D.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 260px;
+}
+
+#main_text {
+    margin: 0 auto;
+    width: 90%;
+    max-width: 700px;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    position: relative;
+    top: 35%;
+}
+
+#main_text h2 {
+    color: #d6ff00;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+#main_text h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+#main_text p {
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Main content */
+.main_contents {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.main_contents h1 {
+    text-align: center;
+    color: #d6ff00;
+    margin-bottom: 15px;
+}
+
+.main_contents > p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    font-size: 16px;
+    color: white;
+}
+
+/* Cards */
+.card {
+    border: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #1c1c1c;
+    color: white;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.card-title {
+    color: #d6ff00;
+}
+
+.card-text {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* 3D viewer */
+#3d-container {
+    width: 100%;
+    height: 400px;
+    background: #f5f5f5;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+}
+
+#drink-info {
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+
+/* 3D section */
+.container h2 {
+    color: #d6ff00;
+}
+
+.container > p {
+    color: white;
+}
+
+/* Logo */
+.logo {
+    margin-top: 3px;
+}
+
+.logo h1 {
+    font-family: cocaColaFont;
+    font-size: 29px;
+    margin: 0;
+    margin-top: -10px;
+    margin-bottom: -15px;
+    float: left;
+    color: white;
+}
+
+.logo h2 {
+    font-family: cocaColaFont;
+    font-size: 31px;
+    margin-top: -6px;
+    margin-bottom: -15px;
+    float: left;
+    color: #d6ff00;
+}
+
+.logo h3 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: -5px;
+    float: left;
+    color: white;
+}
+
+.logo p {
+    font-size: 7px;
+    margin-top: 23px;
+    margin-bottom: 0;
+    padding-left: 3px;
+    color: white;
+}
+
+/* Navbar */
+.navbar_coca_cola {
+    background-color: #050505;
+    border-width: 0;
+    min-height: 70px;
+}
+
+.navbar_coca_cola .navbar-brand {
+    color: white;
+}
+
+.navbar_coca_cola .navbar-brand:hover {
+    color: #d6ff00;
+}
+
+.navbar_coca_cola .navbar-nav > li > a {
+    color: white;
+}
+
+.navbar_coca_cola .navbar-nav > li > a:hover,
+.navbar_coca_cola .navbar-nav > li > a:focus {
+    color: #d6ff00;
+}
+
+.navbar_coca_cola .navbar-toggler {
+    border-color: white;
+    outline: none !important;
+}
+
+.navbar_coca_cola .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(214,255,0,1.0)' stroke-width='4' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+/* Dropdown */
+.dropdown-menu {
+    background-color: #1c1c1c;
+    margin-top: 20px;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    color: #111111;
+    background-color: #d6ff00;
+}
+
+/* Footer */
+.footer {
+    color: white;
+    background-color: #050505;
+    min-height: 50px;
+}
+
+.navbar-text > a {
+    color: #d6ff00;
+    font-size: 12px;
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+.navbar-text > p {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+.copyright {
+    padding-top: 13px;
+}
+
+.social {
+    padding-top: 5px;
+}
+
+/* Small screens */
+@media (min-width: 576px) {
+    #main_3d_image {
+        background-image: url(assets/images/main_3D_768.jpg);
+        height: 288px;
+    }
+
+    .logo h1 {
+        font-size: 41px;
+        margin-top: 0;
+        margin-bottom: -15px;
+    }
+
+    .logo h2 {
+        font-size: 43px;
+        margin-top: 5px;
+        margin-bottom: -15px;
+    }
+
+    .logo h3 {
+        font-size: 31px;
+        margin-top: 5px;
+        margin-bottom: 3px;
+    }
+
+    .logo p {
+        font-size: 10px;
+        margin-top: 45px;
+        padding-left: 8px;
+    }
+}
+
+/* Medium screens */
+@media (min-width: 768px) {
+    #main_3d_image {
+        background-image: url(assets/images/main_3D_970.jpg);
+        height: 363px;
+    }
+
+    #main_text h2 {
+        font-size: 32px;
+    }
+
+    #main_text h3 {
+        font-size: 22px;
+    }
+
+    #main_text p {
+        font-size: 15px;
+    }
+}
+
+/* Large screens */
+@media (min-width: 992px) {
+    #main_3d_image {
+        background-image: url(assets/images/main_3D_1400a.jpg);
+        height: 500px;
+    }
+
+    #main_text {
+        width: 50%;
+        max-width: 700px;
+        margin: 0 auto;
+        top: 35%;
+    }
+
+    .navbar_coca_cola {
+        min-height: 120px;
+    }
+
+    .logo {
+        margin-top: 7px;
+    }
+
+    .logo h1 {
+        font-size: 59px;
+        margin-bottom: -20px;
+    }
+
+    .logo h2 {
+        font-size: 65px;
+        margin-top: 7px;
+        margin-bottom: -25px;
+    }
+
+    .logo h3 {
+        font-size: 40px;
+        margin-top: 15px;
+        margin-bottom: -5px;
+    }
+
+    .logo p {
+        font-size: 14px;
+        padding-top: 65px;
+        padding-left: 12px;
+    }
+
+    
+}
+
+.main_contents > p {
+    color: #ffffff;
+    opacity: 1;
+}
+
+section.text-center > p {
+    color: #ffffff;
+    opacity: 1;
+}
+
+/* About page text fix */
+.main_contents p,
+.main_contents h2 {
+    color: #ffffff;
+}
+
+.main_contents h2 {
+    color: #d6ff00;
+    margin-top: 25px;
+}
